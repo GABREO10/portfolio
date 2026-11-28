@@ -1,8 +1,8 @@
 # Madhur Maheshwari - Projects & Résumé
 
 Public project portfolio and résumé page for Madhur Maheshwari: operations
-platforms, a farmland decision tool, an IPO research tool, websites, and data
-analysis work.
+platforms, a farmland decision tool, an IPO research tool, a wedding gift product,
+a trading signal monitor, websites, and data analysis work.
 
 ## Live site
 
