@@ -160,3 +160,9 @@
 .project-tile, .web-case, .case-section, .flagship-section, .extra-section { scroll-margin-top: 24px; }
 
 img { height: auto; }
+
+/* Back-to-top arrow: always on screen, bottom right. */
+.to-top { position: fixed; right: 22px; bottom: 22px; z-index: 50; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #11110f; color: #d7b84f; border: 1px solid #d7b84f; font: 700 20px/1 Arial, sans-serif; text-decoration: none; box-shadow: 0 8px 24px #11110f40; }
+.to-top:hover, .to-top:focus-visible { background: #d7b84f; color: #11110f; outline: none; }
+@media (max-width: 600px) { .to-top { right: 14px; bottom: 14px; width: 42px; height: 42px; } }
+@media print { .to-top { display: none; } }
