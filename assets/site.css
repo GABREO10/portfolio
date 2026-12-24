@@ -80,6 +80,7 @@
 #tour-reports:checked ~ .tour-panels .tour-panel-reports,
 #tour-offline:checked ~ .tour-panels .tour-panel-offline,
 #tour-legal:checked ~ .tour-panels .tour-panel-legal,
+#tour-models:checked ~ .tour-panels .tour-panel-models,
 #tour-admin:checked ~ .tour-panels .tour-panel-admin { display: block; }
 #tour-tasks:checked ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:checked ~ .tour-tabs [for="tour-schedules"],
@@ -88,6 +89,7 @@
 #tour-reports:checked ~ .tour-tabs [for="tour-reports"],
 #tour-offline:checked ~ .tour-tabs [for="tour-offline"],
 #tour-legal:checked ~ .tour-tabs [for="tour-legal"],
+#tour-models:checked ~ .tour-tabs [for="tour-models"],
 #tour-admin:checked ~ .tour-tabs [for="tour-admin"] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
 #tour-tasks:focus-visible ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:focus-visible ~ .tour-tabs [for="tour-schedules"],
@@ -96,6 +98,7 @@
 #tour-reports:focus-visible ~ .tour-tabs [for="tour-reports"],
 #tour-offline:focus-visible ~ .tour-tabs [for="tour-offline"],
 #tour-legal:focus-visible ~ .tour-tabs [for="tour-legal"],
+#tour-models:focus-visible ~ .tour-tabs [for="tour-models"],
 #tour-admin:focus-visible ~ .tour-tabs [for="tour-admin"] { outline: 2px solid var(--gold); outline-offset: 3px; }
 @media (max-width: 640px) {
   .tour-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
@@ -103,3 +106,23 @@
   .tour-phone { width: 72vw; max-width: 260px; }
   .tour-summary { font-size: 15px; }
 }
+
+/* "Also built" strip: deliberately quiet, between the data lab and the experience section. */
+.extra-section { padding: 0 0 120px; }
+.extra-head { border-top: 1px solid var(--line); padding-top: 28px; margin-bottom: 36px; display: grid; grid-template-columns: minmax(0, .6fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.extra-head h2 { margin: 0; font: 400 32px/1.12 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
+.extra-head p { margin: 0; color: #555047; font-size: 14px; line-height: 1.7; max-width: 640px; }
+.extra-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.extra-grid img { display: block; width: 100%; border: 1px solid var(--line); }
+.extra-grid span { display: block; margin-top: 12px; color: #666057; letter-spacing: .1em; text-transform: uppercase; font-size: 10px; font-weight: 700; }
+@media (max-width: 760px) {
+  .extra-section { padding-bottom: 80px; }
+  .extra-head, .extra-grid { grid-template-columns: 1fr; gap: 22px; }
+}
+
+/* Model views are cropped to the model itself, so they keep their own shape instead of the phone frame. */
+.tour-card.tour-fit { width: 300px; }
+.tour-card.tour-fit img { aspect-ratio: auto; object-fit: contain; }
+/* The number badge drawn over each website capture follows the project index. */
+.website-browser.property-browser:after { content: "Project / 10"; }
+.website-browser.retail-browser:after { content: "Project / 11"; }
