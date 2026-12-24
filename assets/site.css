@@ -71,6 +71,7 @@
 #tour-rent:checked ~ .tour-panels .tour-panel-rent,
 #tour-reports:checked ~ .tour-panels .tour-panel-reports,
 #tour-offline:checked ~ .tour-panels .tour-panel-offline,
+#tour-legal:checked ~ .tour-panels .tour-panel-legal,
 #tour-admin:checked ~ .tour-panels .tour-panel-admin { display: block; }
 #tour-tasks:checked ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:checked ~ .tour-tabs [for="tour-schedules"],
@@ -78,6 +79,7 @@
 #tour-rent:checked ~ .tour-tabs [for="tour-rent"],
 #tour-reports:checked ~ .tour-tabs [for="tour-reports"],
 #tour-offline:checked ~ .tour-tabs [for="tour-offline"],
+#tour-legal:checked ~ .tour-tabs [for="tour-legal"],
 #tour-admin:checked ~ .tour-tabs [for="tour-admin"] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
 #tour-tasks:focus-visible ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:focus-visible ~ .tour-tabs [for="tour-schedules"],
@@ -85,6 +87,7 @@
 #tour-rent:focus-visible ~ .tour-tabs [for="tour-rent"],
 #tour-reports:focus-visible ~ .tour-tabs [for="tour-reports"],
 #tour-offline:focus-visible ~ .tour-tabs [for="tour-offline"],
+#tour-legal:focus-visible ~ .tour-tabs [for="tour-legal"],
 #tour-admin:focus-visible ~ .tour-tabs [for="tour-admin"] { outline: 2px solid var(--gold); outline-offset: 3px; }
 @media (max-width: 640px) {
   .tour-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
