@@ -126,3 +126,31 @@
 /* The number badge drawn over each website capture follows the project index. */
 .website-browser.property-browser:after { content: "Project / 10"; }
 .website-browser.retail-browser:after { content: "Project / 11"; }
+
+/* Depth blocks inside a case study: a short lede, close-up screens, and a second row of figures. */
+.deep { margin-top: 84px; }
+.deep-lede { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1fr); gap: 40px; align-items: start; border-top: 1px solid var(--rule); padding-top: 28px; }
+.deep-lede h3 { margin: 0; font: 400 30px/1.12 Georgia, "Times New Roman", serif; letter-spacing: -.02em; }
+.deep-lede p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; max-width: 680px; }
+.deep .shot-label { margin: 0 0 14px; text-align: left; }
+.deep .shot-grid { margin-top: 40px; }
+.case-facts.deep-facts { margin-top: 56px; }
+.case-facts.deep-facts b { font-size: clamp(26px, 3vw, 40px); }
+/* Log excerpt in the investment tracker. */
+.shot-label.run-log-label { margin: 44px 0 12px; text-align: left; }
+.run-log { margin: 0; padding: 22px 24px; background: #11110f; color: #e9e4d6; font: 12px/1.75 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; overflow-x: auto; white-space: pre; }
+/* Research pages: one row per page, text on the left and its screens on the right. */
+.extra-list { display: grid; gap: 0; }
+.extra-item { display: grid; grid-template-columns: minmax(0, .6fr) minmax(0, 1fr); gap: 40px; align-items: start; border-top: 1px solid var(--line); padding: 30px 0 34px; }
+.extra-text h3 { margin: 0 0 10px; font: 400 24px/1.15 Georgia, "Times New Roman", serif; }
+.extra-text p { margin: 0; color: #555047; font-size: 13.5px; line-height: 1.7; }
+.extra-nums { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 6px; color: #555047; font-size: 12.5px; }
+.extra-nums b { color: var(--ink); font-weight: 700; }
+.extra-grid.extra-grid-1 { grid-template-columns: 1fr; }
+.extra-grid.extra-grid-3 { grid-template-columns: 1fr 1fr; }
+.extra-grid.extra-grid-3 > a:first-child { grid-column: 1 / -1; }
+@media (max-width: 820px) {
+  .deep-lede, .extra-item { grid-template-columns: 1fr; gap: 18px; }
+  .deep { margin-top: 56px; }
+  .extra-grid.extra-grid-3 { grid-template-columns: 1fr; }
+}

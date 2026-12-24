@@ -199,16 +199,42 @@
       <a class="shot" href="assets/ipo-reader-accuracy.png" target="_blank" aria-label="Open the reader accuracy table at full resolution">
         <img src="assets/ipo-reader-accuracy.png" alt="Accuracy table comparing the reader's values with answers read from the page images, with no wrong value" loading="lazy"/>
         <div class="appsheet-caption"><span>07 / Accuracy</span><strong>Every value judged against the page</strong><small>Open ↗</small></div>
-      </a>
-    </div>
-    <div class="case-points">
+</a>
+</div>
+<div class="deep" id="ipo-proof">
+<p class="shot-label">Inside the reader · proof pack for one offer document · issuer name removed</p>
+<div class="deep-lede"><h3>Every figure has to earn its place</h3><p>For one mainboard offer document the reader wanted 952 cells, each a line in one period on one basis. It kept 600 as proved figures, proved that 15 are not printed at all, refused 5 that failed the document's own arithmetic, and left 332 unsettled rather than guess. Every kept figure names its PDF page and the proof it rests on: the exact printed quote, or an identity the document's own numbers satisfy, such as total assets equal to non-current plus current.</p></div>
+<div class="shot-grid">
+<a class="shot" href="assets/ipo-proof-01.webp" target="_blank" aria-label="Open five states for every cell the reader wanted at full resolution">
+<img src="assets/ipo-proof-01.webp" alt="Proof pack page with a tally of 600 proved figures, 15 proved absent, 5 proved unreadable, 332 not settled and 100 not wanted, above a table of cells with state, code, page and proof" loading="lazy"/>
+<div class="appsheet-caption"><span>08 / Proof pack</span><strong>Five states for every cell the reader wanted</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-proof-02.webp" target="_blank" aria-label="Open a figure is kept when the page's own sums agree at full resolution">
+<img src="assets/ipo-proof-02.webp" alt="Balance sheet lines proved by identity, each row showing the printed value, the page and the arithmetic that confirms it" loading="lazy"/>
+<div class="appsheet-caption"><span>09 / Proved by arithmetic</span><strong>A figure is kept when the page's own sums agree</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-proof-03.webp" target="_blank" aria-label="Open one failed check, and the figure is refused at full resolution">
+<img src="assets/ipo-proof-03.webp" alt="A profit figure marked proved unreadable because one cross-check against the statement of adjustments failed" loading="lazy"/>
+<div class="appsheet-caption"><span>10 / Withheld</span><strong>One failed check, and the figure is refused</strong><small>Open ↗</small></div>
+</a>
+</div>
+<div class="case-facts deep-facts">
+<div><b>191,000</b><span>lines of Python in the shared repository, 79,000 of them tests</span></div>
+<div><b>5,020</b><span>Python test functions across 342 files</span></div>
+<div><b>484</b><span>offer documents kept; 105 read in full for the back-tests</span></div>
+<div><b>0 of 12</b><span>scoring models passed the walk-forward test. Reported as found; nothing was loosened</span></div>
+</div>
+</div>
+<div class="case-points">
       <article class="case-point"><span>01</span><h3>Reads the whole filing</h3><p>Maps the table of contents to PDF pages, reads scanned pages through OCR, and keeps about 3,000 quoted values from a full offer document, each with its page.</p></article>
       <article class="case-point"><span>02</span><h3>Proof before a figure is kept</h3><p>An AI reading stays only if code finds its quote on the page and the figures add up. Anything that fails is dropped, never repaired.</p></article>
       <article class="case-point"><span>03</span><h3>Tested on history</h3><p>The rule checks were back-tested on 894 past IPOs without hindsight, and any rule change must show a before-and-after table first. The longer one-to-two-year view is still being proven, and the tool says so.</p></article>
       <article class="case-point"><span>04</span><h3>Evidence, never a call</h3><p>The report and its chat answer only from the filing and the collected data. The tool presents evidence for a decision and does not make one.</p></article>
       <article class="case-point"><span>05</span><h3>Finds its own documents</h3><p>A finder looks on the issuer's and lead managers' own sites for the final offer document. In an unaided trial it found 7 of 11, up from none, and a newer document is re-read automatically while the older report is kept if the new one is poorer.</p></article>
       <article class="case-point"><span>06</span><h3>Says why a verdict moved</h3><p>Each verdict was rebuilt nightly and saved only when something changed, with a log naming the check that moved it. Every unknown carries a reason, such as "not in the document", and a forward scorecard sets each pre-listing verdict against later prices.</p></article>
-    </div>
+<article class="case-point"><span>07</span><h3>Missing is never zero</h3><p>A figure the document does not print is recorded as absent, with one of eight named reasons, and can never count as a pass. Pushing on those gaps took average evidence coverage per issue from 36 to 83 and cut "figure missing" points from 615 to 200.</p></article>
+<article class="case-point"><span>08</span><h3>Built for a weak line and a cost cap</h3><p>After measuring 15 to 33 percent packet loss on the office line, AI calls were streamed and dropped stretches retried. A daily token cap falls back to free models, and the nightly pass saves only real changes.</p></article>
+</div>
   </div>
 </section>
 
@@ -258,14 +284,44 @@
       <a class="shot shot-crop" href="assets/land-global-crops.png" target="_blank" aria-label="Open the global crop match section at full resolution">
         <img src="assets/land-global-crops.png" alt="Global crop card listing the checks a foreign crop passes, what is still unread, its observed range and a 2041–2070 climate projection" loading="lazy"/>
         <div class="appsheet-caption"><span>07 / World</span><strong>One crop card: what fits, what is unknown, and why</strong><small>Open ↗</small></div>
-      </a>
-    </div>
-    <div class="case-points">
+</a>
+</div>
+<div class="deep" id="land-world">
+<p class="shot-label">The world-crop section up close · real page and crop data · sample field and weather record</p>
+<div class="deep-lede"><h3>How far one crop card goes</h3><p>For a sample field near Jaipur the section reads the field's climate class, finds the 100 most similar places outside South Asia and what their harvest maps show, then screens every listed crop. A card such as jojoba states what passed, what is still unread, where it has been tried in Rajasthan and how that went, the import-permit position with the date it was checked, and a 2041 to 2070 projection across five climate models. Every line links to its source.</p></div>
+<div class="shot-grid">
+<a class="shot" href="assets/land-world-01.webp" target="_blank" aria-label="Open the field's climate, and 100 places like it at full resolution">
+<img src="assets/land-world-01.webp" alt="Climate screen header showing what the field was matched against and the crops harvested in the 100 most similar places abroad" loading="lazy"/>
+<div class="appsheet-caption"><span>08 / Climate screen</span><strong>The field's climate, and 100 places like it</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/land-world-02.webp" target="_blank" aria-label="Open a shortlist ranked by evidence, not by hope at full resolution">
+<img src="assets/land-world-02.webp" alt="Start here shortlist of crops such as jojoba, olive and henna, each with where it was grown or tried in the same climate class" loading="lazy"/>
+<div class="appsheet-caption"><span>09 / Start here</span><strong>A shortlist ranked by evidence, not by hope</strong><small>Open ↗</small></div>
+</a>
+<a class="shot shot-crop" href="assets/land-world-03.webp" target="_blank" aria-label="Open jojoba: what passed, what is unknown, where it failed at full resolution">
+<img src="assets/land-world-03.webp" alt="Full jojoba card with unread checks, soil and nutrient notes, permit position, climate projection, evidence score and outcomes of plantings in Rajasthan" loading="lazy"/>
+<div class="appsheet-caption"><span>10 / One full card</span><strong>Jojoba: what passed, what is unknown, where it failed</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/land-world-04.webp" target="_blank" aria-label="Open the section lists what it cannot tell you at full resolution">
+<img src="assets/land-world-04.webp" alt="List of plain statements on what the screen does and does not establish, each tagged as an estimate" loading="lazy"/>
+<div class="appsheet-caption"><span>11 / Limits</span><strong>The section lists what it cannot tell you</strong><small>Open ↗</small></div>
+</a>
+</div>
+<div class="case-facts deep-facts">
+<div><b>414</b><span>documented plantings of foreign crops in India, 171 species in 19 states, used as a test panel</span></div>
+<div><b>971,675</b><span>harvest-map cells outside South Asia in the world test bed</span></div>
+<div><b>10.2% → 0.6%</b><span>wrong rejections on foreign cells after the frost and cold-limit rules</span></div>
+<div><b>90 of 137</b><span>really-grown crops recovered by the 30-crop shortlist, against 16 for the plain list</span></div>
+</div>
+</div>
+<div class="case-points">
       <article class="case-point"><span>01</span><h3>Soil from real lab tests</h3><p>Finds the government Soil Health Card results nearest the field across twelve parameters, from nitrogen and pH to zinc and boron, and says plainly when they come from neighbouring fields.</p></article>
       <article class="case-point"><span>02</span><h3>Water, mapped and measured</h3><p>Rivers, canals and ponds within 5 km, the long rainfall record, the shape of the land, and a borewell calculator that turns a simple drum test into daily supply.</p></article>
       <article class="case-point"><span>03</span><h3>Grown elsewhere in this climate</h3><p>Each foreign crop card shows where it is farmed at scale in the same climate, who grows the most, India's imports, the import-permit rule, and how the field fares in 2041–2070 climate projections. Observed ranges come from 1.74 million licence-checked GBIF records.</p></article>
       <article class="case-point"><span>04</span><h3>Verdicts that can be traced</h3><p>Crop screening is deterministic and every line names its source. A startup self-check re-screens 20 pinned crops and refuses to run if any answer changes. AI only explains completed verdicts and never changes them.</p></article>
-    </div>
+<article class="case-point"><span>05</span><h3>Measured three ways, corrected in the open</h3><p>Nobody has ground truth for whether a foreign crop would grow on a given field, so the section is tested against Indian districts, a sourced panel of plantings and world harvest maps. An internal audit found the first accuracy figure flattered, 65 in 100, and the accuracy page now shows the strict 55.</p></article>
+<article class="case-point"><span>06</span><h3>Tried, measured, left out</h3><p>Six ideas were built and measured, then deliberately not adopted, each with a written experiment: a continuous suitability score, irrigated-share softening, regional calendars and three more. The world-crop work took 240 commits, and the repository now holds 95 test files and 93 documents.</p></article>
+</div>
   </div>
 </section>
 
@@ -438,13 +494,26 @@
       <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>Investment tracker · summary sheet</b></div>
       <img src="assets/invest-tracker.webp" alt="Summary sheet with two tables, holdings by type and listed shares by portfolio manager, with every figure and name replaced by a grey bar" loading="lazy"/>
       <div class="appsheet-caption"><span>01 / Summary</span><strong>Where the money is, with every figure covered</strong><small>Open ↗</small></div>
-    </a>
-    <div class="case-points">
+</a>
+<p class="shot-label run-log-label">From the hourly log · company names removed</p>
+<pre class="run-log" aria-label="Excerpt from the hourly check log">21 Dec 13:02  0 new, 0 queued, nothing big: no Claude run
+21 Dec 13:33  0 new, 0 queued, nothing big: no Claude run
+21 Dec 14:33  1 new, 1 queued, nothing big: no Claude run
+21 Dec 15:34  1 new, 2 queued, nothing big: no Claude run
+24 Dec 08:33  starting Claude for 1 filings
+24 Dec 08:35  done: one big new announcement [company removed], added to the sheet, rows read back, no error values
+24 Dec 09:34  0 new, 0 queued, nothing big: no Claude run
+24 Dec 11:30  skipped: daily refresh hours
+24 Dec 13:35  starting Claude for 1 filings
+24 Dec 13:39  done: one big new announcement [company removed], added to the sheet, rows read back, no error values</pre>
+<div class="case-points">
       <article class="case-point"><span>01</span><h3>No feed, so careful pulls</h3><p>Results and calls have no API. The scripts read public company pages slowly, one file per company, and resume where they stopped.</p></article>
       <article class="case-point"><span>02</span><h3>AI only when it matters</h3><p>The hourly check costs nothing unless a filing looks big. Only then does it start a headless AI run, with a restricted list of tools.</p></article>
       <article class="case-point"><span>03</span><h3>Two schedules, one queue</h3><p>The hourly job queues what it finds and clears the new mark, so the daily run never handles the same filing twice.</p></article>
       <article class="case-point"><span>04</span><h3>Text stays text</h3><p>Every cell written to the sheet is guarded, so a ticker or a ratio is never misread as a date or a formula.</p></article>
-    </div>
+<article class="case-point"><span>05</span><h3>Promises, checked later</h3><p>What management said on each call is filed beside what the company later reported, in 91 promise files and 71 sets of call notes drawn from 333 documents, so a kept or missed commitment is visible at the next result.</p></article>
+<article class="case-point"><span>06</span><h3>A written order of trust</h3><p>Where two sources disagree on a fund holding, a written order of trust decides. A scanned statement was typed in by hand and tied back to its own printed totals before it was used.</p></article>
+</div>
   </div>
 </section>
 
@@ -540,16 +609,38 @@
 </section>
 
 <section class="extra-section" id="planners">
-  <div class="shell">
-    <div class="extra-head">
-      <h2>Also built: research planners</h2>
-      <p>Planning pages I made for friends and for my own research, each fed by a research pass and kept current by a scheduled refresh: a master's planner covering 262 programmes at 152 schools in 22 countries that accepts a change only from an official source, a remote job planner with boards, employers and an application tracker, and a pay and openings planner.</p>
-    </div>
-    <div class="extra-grid">
-      <a href="assets/planner-boards.webp" target="_blank"><img src="assets/planner-boards.webp" alt="Planner page listing job boards in groups, each with a short note and a Save button" loading="lazy"/><span>Remote job planner · where to look</span></a>
-      <a href="assets/planner-pay.webp" target="_blank"><img src="assets/planner-pay.webp" alt="Chart of entry pay ranges for one role across about twenty cities, in US dollars" loading="lazy"/><span>Pay by market · one role across twenty cities</span></a>
-    </div>
-  </div>
+<div class="shell">
+<div class="extra-head">
+<h2>Also built: research pages and planners</h2>
+<p>Pages I made for friends and for my own research. Each one starts with a research pass across official and primary sources, says plainly what it could not confirm, and most are kept current by a scheduled refresh.</p>
+</div>
+<div class="extra-list">
+<article class="extra-item">
+<div class="extra-text"><h3>India battery sector map</h3><p>A one-page map of India's battery supply chain, walked step by step from buyers back to refined lithium: what is announced against what is switched on, what each step earns, and how solar played out first. Every chart opens as a table, and the page ends with what it cannot tell you. Research, not advice.</p><ul class="extra-nums"><li><b>9</b> charts, each with its table</li><li><b>12 of 226</b> GWh of cell capacity found switched on against announced</li><li><b>5</b> steps of the chain mapped</li></ul></div>
+<div class="extra-grid extra-grid-3">
+<a href="assets/research-battery-01.webp" target="_blank"><img src="assets/research-battery-01.webp" alt="Three short findings on India's battery chain above five headline figures" loading="lazy"/><span>The short version · three findings, five figures</span></a>
+<a href="assets/research-battery-02.webp" target="_blank"><img src="assets/research-battery-02.webp" alt="Bar chart of cell factory capacity announced against commissioned for eight companies, beside China's share of each step" loading="lazy"/><span>Announced against built</span></a>
+<a href="assets/research-battery-03.webp" target="_blank"><img src="assets/research-battery-03.webp" alt="Charts of lithium carbonate price, battery pack price and winning bids in Indian grid-battery auctions" loading="lazy"/><span>Prices and auction bids</span></a>
+</div>
+</article>
+<article class="extra-item">
+<div class="extra-text"><h3>Master's abroad planner</h3><p>A planner for one applicant's master's search: programmes matched to a three-year degree, with deadlines, test waivers, scholarships, loans, visas and city costs. A scheduled check every third day accepts a change only from an official page.</p><ul class="extra-nums"><li><b>262</b> programmes</li><li><b>152</b> schools in 22 countries</li><li><b>191</b> distinct sources in the research report</li></ul></div>
+</article>
+<article class="extra-item">
+<div class="extra-text"><h3>Remote job planner</h3><p>Where to look, who hires remotely from India and what each kind of role asks for, with an application tracker. Each employer card says what evidence of remote hiring was found, and says so when none was.</p><ul class="extra-nums"><li><b>167</b> job boards</li><li><b>77</b> employers</li><li><b>33</b> kinds of role</li></ul></div>
+<div class="extra-grid extra-grid-2">
+<a href="assets/planner-boards.webp" target="_blank"><img src="assets/planner-boards.webp" alt="Planner page listing job boards in groups, each with a short note and a Save button" loading="lazy"/><span>Where to look</span></a>
+<a href="assets/planner-employers.webp" target="_blank"><img src="assets/planner-employers.webp" alt="Employer cards grouped into global remote-first companies and Indian startups, some marked best fit" loading="lazy"/><span>Employers, with the evidence found</span></a>
+</div>
+</article>
+<article class="extra-item">
+<div class="extra-text"><h3>Pay and openings planner</h3><p>Entry pay for one role compared across about twenty cities, each range with its source, beside a list of current openings that a scheduled refresh rechecks every third day and marks closed when they close.</p><ul class="extra-nums"><li><b>19</b> roles with pay ranges</li><li><b>183</b> openings tracked</li><li><b>177</b> distinct sources in the research report</li></ul></div>
+<div class="extra-grid extra-grid-1">
+<a href="assets/planner-pay.webp" target="_blank"><img src="assets/planner-pay.webp" alt="Chart of entry pay ranges for one role across about twenty cities, in US dollars" loading="lazy"/><span>Pay by market · one role across twenty cities</span></a>
+</div>
+</article>
+</div>
+</div>
 </section>
 
 <section class="services-section" id="experience">
