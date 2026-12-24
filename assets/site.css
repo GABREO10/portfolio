@@ -154,3 +154,7 @@
   .deep { margin-top: 56px; }
   .extra-grid.extra-grid-3 { grid-template-columns: 1fr; }
 }
+
+/* A project reached from the index is marked, since three of them share one row. */
+.project-tile:target, .web-case:target { outline: 2px solid #d7b84f; outline-offset: 10px; }
+.project-tile, .web-case, .case-section, .flagship-section, .extra-section { scroll-margin-top: 24px; }
