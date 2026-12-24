@@ -31,8 +31,16 @@
   display: inline-block;
 }
 
+/* Neighbouring projects never share a background: Homepal is light, Trading Watch Bot keeps the default green. */
+.case-section.case-light {
+  --fg: var(--ink);
+  --muted: #514c45;
+  --rule: #11110f47;
+  --accent: #607c05;
+  background: var(--paper-deep);
+}
+.case-light .shot { box-shadow: 0 24px 60px #11110f24; }
 .case-section.case-watchbot {
-  background: var(--ink);
   padding-block: clamp(80px, 10vw, 115px);
 }
 

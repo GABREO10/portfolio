@@ -65,16 +65,16 @@
   <div class="shell">
     <div class="index-head">
       <div><p class="kicker">Project index</p><h2>Thirteen projects,<br/><i>start to finish.</i></h2></div>
-      <p class="section-note">Projects 01–06 were completed in my Digital Transformation Lead role at Jai Hasti Infra LLP. Projects 07–13 were completed separately. Select a project for screenshots and details.</p>
+      <p class="section-note">In order of importance. Projects 01–04, 06 and 07 were completed in my Digital Transformation Lead role at Jai Hasti Infra LLP; the others were completed separately. Select a project for screenshots and details.</p>
     </div>
     <div class="index-list">
       <a class="index-row" href="#flagship"><span>01</span><strong>Facilities Operations Platform</strong><em>Operations &amp; money platform for five buildings · React, TypeScript, Supabase</em><b>↓</b></a>
-      <a class="index-row" href="#appsheet"><span>02</span><strong>AppSheet Operations System</strong><em>Workflow automation · 10 tables, 80-page manual</em><b>↓</b></a>
+      <a class="index-row" href="#ipo"><span>02</span><strong>IPO Dossier</strong><em>IPO research tool · Python prospectus reader, back-tested checks</em><b>↓</b></a>
       <a class="index-row" href="#land"><span>03</span><strong>Land Project</strong><em>Farmland decision tool · soil, water, satellite &amp; world crop data</em><b>↓</b></a>
-      <a class="index-row" href="#ipo"><span>04</span><strong>IPO Dossier</strong><em>IPO research tool · Python prospectus reader, back-tested checks</em><b>↓</b></a>
-      <a class="index-row" href="#rice-paddy"><span>05</span><strong>Rice Paddy Price Prediction</strong><em>Time-series backtesting · Python, LightGBM &amp; XGBoost</em><b>↓</b></a>
-      <a class="index-row" href="#homepal"><span>06</span><strong>Homepal Household</strong><em>iPhone app · published on the App Store</em><b>↓</b></a>
-      <a class="index-row" href="#lifafa"><span>07</span><strong>Lifafa</strong><em>Wedding gift web app · live product, Next.js on Cloudflare</em><b>↓</b></a>
+      <a class="index-row" href="#homepal"><span>04</span><strong>Homepal Household</strong><em>iPhone app · published on the App Store</em><b>↓</b></a>
+      <a class="index-row" href="#lifafa"><span>05</span><strong>Lifafa</strong><em>Wedding gift web app · live product, Next.js on Cloudflare</em><b>↓</b></a>
+      <a class="index-row" href="#appsheet"><span>06</span><strong>AppSheet Operations System</strong><em>Workflow automation · 10 tables, 80-page manual</em><b>↓</b></a>
+      <a class="index-row" href="#rice-paddy"><span>07</span><strong>Rice Paddy Price Prediction</strong><em>Time-series backtesting · Python, LightGBM &amp; XGBoost</em><b>↓</b></a>
       <a class="index-row" href="#watchbot"><span>08</span><strong>Trading Watch Bot</strong><em>Signal monitoring tool · Python, FastAPI</em><b>↓</b></a>
       <a class="index-row" href="#web"><span>09</span><strong>Premium Property Website</strong><em>Responsive website · enquiry journey</em><b>↓</b></a>
       <a class="index-row" href="#web"><span>10</span><strong>Plant Retail Website</strong><em>Catalogue website · retail &amp; wholesale paths</em><b>↓</b></a>
@@ -137,62 +137,59 @@
   </div>
 </section>
 
-<section class="appsheet-section" id="appsheet">
-  <div class="shell appsheet-intro">
-    <div class="appsheet-copy">
-      <p class="kicker">02 / Business operations system</p>
-      <h2>An AppSheet system<br/><i>for everyday work.</i></h2>
-      <p class="appsheet-lede">In my Digital Transformation Lead role, I built an AppSheet application for assigning work, requesting approvals, recording readings, tracking history, and keeping staff and managers informed.</p>
-    </div>
-    <div class="appsheet-facts">
-      <div><b>80 pages</b><span>complete setup and handover guide</span></div>
-      <div><b>10 tables</b><span>connected business information</span></div>
-      <div><b>Controlled access</b><span>different views for staff and managers</span></div>
-      <div><b>Automated</b><span>scheduled work, reminders, and notifications</span></div>
+<section class="case-section case-ipo" id="ipo">
+  <div class="shell case-intro">
+    <div><p class="kicker">02 / Investment research tool</p><h2>IPO<br/><i>Dossier.</i></h2></div>
+    <div class="case-summary">
+      <p class="case-lede">A research tool for Indian IPOs that reads the whole offer document and tests every figure against the page it came from.</p>
+      <p>A Python reader maps each filing and extracts the offer terms and financial statements. AI fills a gap only when its exact quote is found on the named page and the document's own arithmetic agrees. The dashboard tracks open, upcoming and listed issues, builds a report and a short decision brief, and overlays the live subscription book, grey-market premium and anchor investors; a nightly job reruns 47 rule-based checks against a history of nearly 900 past IPOs.</p>
+      <div class="case-note"><span></span>Current-role project · co-developed with a project partner · I built the prospectus reader, the history table, and the scoring and back-tests · public market data shown · private notes removed</div>
     </div>
   </div>
-  <div class="shell appsheet-proof">
-    <div class="appsheet-proof-head">
-      <div><p class="kicker">Real project screenshots · private details removed</p><h3>Clear for managers.<br/><i>Simple for staff.</i></h3></div>
-      <p>The desktop view shows how work is organised. The mobile view shows what staff use while completing it.</p>
+  <div class="shell">
+    <div class="case-facts">
+      <div><b>0</b><span>wrong values across 33 test documents: 549 correct and 111 withheld</span></div>
+      <div><b>894</b><span>past IPOs back-tested, each judged only on what was known when it opened</span></div>
+      <div><b>1,213</b><span>past issues in the history table behind the back-tests</span></div>
+      <div><b>47</b><span>checks per issue, every unknown named and never counted as zero</span></div>
     </div>
-    <div class="appsheet-device-grid">
-      <a class="appsheet-desktop" href="assets/appsheet-desktop-workflow.png" target="_blank" aria-label="Open the desktop AppSheet workflow configuration at full resolution">
-        <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>Desktop build view · role-filtered task workflow</b></div>
-        <img src="assets/appsheet-desktop-workflow.png" alt="Desktop AppSheet workflow configuration showing a role-filtered open tasks slice" loading="lazy"/>
-        <div class="appsheet-caption"><span>01 / Desktop</span><strong>Role-filtered task logic</strong><small>Open full resolution ↗</small></div>
-      </a>
-      <a class="appsheet-mobile" href="assets/appsheet-equipment-sanitized.png" target="_blank" aria-label="Open the mobile AppSheet field workflow at full resolution">
-        <div class="mobile-top" aria-hidden="true"><span>9:41</span><b>Field workflow</b><span>●●●</span></div>
-        <img src="assets/appsheet-equipment-sanitized.png" alt="Sanitized mobile AppSheet equipment selection workflow" loading="lazy"/>
-        <div class="appsheet-caption"><span>02 / Mobile</span><strong>Equipment selection</strong><small>Open full resolution ↗</small></div>
-      </a>
-    </div>
-    <a class="appsheet-data-map" href="assets/appsheet-schedules-sanitized.png" target="_blank" aria-label="Open the sanitized AppSheet schedule data map at full resolution">
-      <div class="appsheet-data-copy">
-        <p class="case-label">Work schedule</p>
-        <h3>Recurring tasks organised by location, owner, priority, and frequency.</h3>
-        <p>This view shows how daily checks, monthly readings, and annual services are planned behind the app.</p>
-        <span>Open full resolution ↗</span>
-      </div>
-      <img src="assets/appsheet-schedules-sanitized.png" alt="Sanitized schedule data backing the AppSheet operations workflow" loading="lazy"/>
+    <p class="shot-label">Real product · public market data</p>
+    <a class="shot shot-main" href="assets/ipo-dashboard.png" target="_blank" aria-label="Open the IPO Dossier dashboard at full resolution">
+      <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>IPO Dossier · dashboard</b></div>
+      <img src="assets/ipo-dashboard.png" alt="IPO Dossier dashboard with a question box, an issue report, upcoming IPO cards and recent listing performance" loading="lazy"/>
+      <div class="appsheet-caption"><span>01 / Dashboard</span><strong>Open issues, reports and listing results in one view</strong><small>Open full resolution ↗</small></div>
     </a>
-    <div class="appsheet-documentation" id="appsheet-manual">
-      <div class="manual-preview" aria-label="Selected pages from the implementation manual">
-        <a class="manual-page manual-page-primary" href="assets/manual-task-schema.png" target="_blank" aria-label="Open the task setup manual page at full resolution"><img src="assets/manual-task-schema.png" alt="Manual page explaining task information and rules" loading="lazy"/><span>Task setup · open page ↗</span></a>
-        <a class="manual-page manual-page-secondary" href="assets/manual-workflow-rules.png" target="_blank" aria-label="Open the workflow rules manual page at full resolution"><img src="assets/manual-workflow-rules.png" alt="Manual page documenting conditional workflow formulas and validation rules" loading="lazy"/><span>Workflow rules · open page ↗</span></a>
-      </div>
-      <div class="manual-content">
-        <p class="case-label">Setup and handover guide</p>
-        <h3>A complete guide to running the system.</h3>
-        <p class="manual-lede">The 80-page manual explains how to set up, test, use, and maintain the application.</p>
-        <div class="manual-chapters">
-          <article><span>01</span><div><h4>Information setup</h4><p>What information is stored, where it belongs, and which rules keep it accurate.</p></div></article>
-          <article><span>02</span><div><h4>Access levels</h4><p>What staff and managers can see and do inside the application.</p></div></article>
-          <article><span>03</span><div><h4>Daily workflows</h4><p>How tasks, approvals, requests, readings, and schedules move from start to finish.</p></div></article>
-          <article><span>04</span><div><h4>Automation &amp; support</h4><p>How reminders, notifications, testing, troubleshooting, and recovery are handled.</p></div></article>
-        </div>
-      </div>
+    <div class="shot-grid">
+      <a class="shot" href="assets/ipo-report-top.png" target="_blank" aria-label="Open the report story section at full resolution">
+        <img src="assets/ipo-report-top.png" alt="Top of an IPO report with issue terms and the company story, each point cited to a prospectus page" loading="lazy"/>
+        <div class="appsheet-caption"><span>02 / Report</span><strong>The story, cited to the page</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/ipo-report-financials.png" target="_blank" aria-label="Open the report financials section at full resolution">
+        <img src="assets/ipo-report-financials.png" alt="Financials section of an IPO report with restated figures, page references and ratio readings" loading="lazy"/>
+        <div class="appsheet-caption"><span>03 / Financials</span><strong>Restated figures and ratios</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/ipo-decision-sheet.png" target="_blank" aria-label="Open the decision brief at full resolution">
+        <img src="assets/ipo-decision-sheet.png" alt="Decision brief with hard-stop checks and the evidence for each" loading="lazy"/>
+        <div class="appsheet-caption"><span>04 / Decision brief</span><strong>Hard stops, with their evidence</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/ipo-anchors.png" target="_blank" aria-label="Open the anchor investor records at full resolution">
+        <img src="assets/ipo-anchors.png" alt="Anchor investor table showing each fund house's record against the Nifty 50" loading="lazy"/>
+        <div class="appsheet-caption"><span>05 / Anchors</span><strong>324 fund houses, measured against the Nifty</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/ipo-reader-extraction.png" target="_blank" aria-label="Open the prospectus reader output at full resolution">
+        <img src="assets/ipo-reader-extraction.png" alt="Prospectus reader output listing each value read, as printed, with its PDF page" loading="lazy"/>
+        <div class="appsheet-caption"><span>06 / Reader</span><strong>Every value with its PDF page</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/ipo-reader-accuracy.png" target="_blank" aria-label="Open the reader accuracy table at full resolution">
+        <img src="assets/ipo-reader-accuracy.png" alt="Accuracy table comparing the reader's values with answers read from the page images, with no wrong value" loading="lazy"/>
+        <div class="appsheet-caption"><span>07 / Accuracy</span><strong>Every value judged against the page</strong><small>Open ↗</small></div>
+      </a>
+    </div>
+    <div class="case-points">
+      <article class="case-point"><span>01</span><h3>Reads the whole filing</h3><p>Maps the table of contents to PDF pages, reads scanned pages through OCR, and keeps about 3,000 quoted values from a full offer document, each with its page.</p></article>
+      <article class="case-point"><span>02</span><h3>Proof before a figure is kept</h3><p>An AI reading stays only if code finds its quote on the page and the figures add up. Anything that fails is dropped, never repaired.</p></article>
+      <article class="case-point"><span>03</span><h3>Tested on history</h3><p>The rule checks were back-tested on 894 past IPOs without hindsight, and any rule change must show a before-and-after table first. The longer one-to-two-year view is still being proven, and the tool says so.</p></article>
+      <article class="case-point"><span>04</span><h3>Evidence, never a call</h3><p>The report and its chat answer only from the filing and the collected data. The tool presents evidence for a decision and does not make one.</p></article>
     </div>
   </div>
 </section>
@@ -254,113 +251,9 @@
   </div>
 </section>
 
-<section class="case-section case-ipo" id="ipo">
+<section class="case-section case-light" id="homepal">
   <div class="shell case-intro">
-    <div><p class="kicker">04 / Investment research tool</p><h2>IPO<br/><i>Dossier.</i></h2></div>
-    <div class="case-summary">
-      <p class="case-lede">A research tool for Indian IPOs that reads the whole offer document and tests every figure against the page it came from.</p>
-      <p>A Python reader maps each filing and extracts the offer terms and financial statements. AI fills a gap only when its exact quote is found on the named page and the document's own arithmetic agrees. The dashboard tracks open, upcoming and listed issues, builds a report and a short decision brief, and overlays the live subscription book, grey-market premium and anchor investors; a nightly job reruns 47 rule-based checks against a history of nearly 900 past IPOs.</p>
-      <div class="case-note"><span></span>Current-role project · co-developed with a project partner · I built the prospectus reader, the history table, and the scoring and back-tests · public market data shown · private notes removed</div>
-    </div>
-  </div>
-  <div class="shell">
-    <div class="case-facts">
-      <div><b>0</b><span>wrong values across 33 test documents: 549 correct and 111 withheld</span></div>
-      <div><b>894</b><span>past IPOs back-tested, each judged only on what was known when it opened</span></div>
-      <div><b>1,213</b><span>past issues in the history table behind the back-tests</span></div>
-      <div><b>47</b><span>checks per issue, every unknown named and never counted as zero</span></div>
-    </div>
-    <p class="shot-label">Real product · public market data</p>
-    <a class="shot shot-main" href="assets/ipo-dashboard.png" target="_blank" aria-label="Open the IPO Dossier dashboard at full resolution">
-      <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>IPO Dossier · dashboard</b></div>
-      <img src="assets/ipo-dashboard.png" alt="IPO Dossier dashboard with a question box, an issue report, upcoming IPO cards and recent listing performance" loading="lazy"/>
-      <div class="appsheet-caption"><span>01 / Dashboard</span><strong>Open issues, reports and listing results in one view</strong><small>Open full resolution ↗</small></div>
-    </a>
-    <div class="shot-grid">
-      <a class="shot" href="assets/ipo-report-top.png" target="_blank" aria-label="Open the report story section at full resolution">
-        <img src="assets/ipo-report-top.png" alt="Top of an IPO report with issue terms and the company story, each point cited to a prospectus page" loading="lazy"/>
-        <div class="appsheet-caption"><span>02 / Report</span><strong>The story, cited to the page</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-report-financials.png" target="_blank" aria-label="Open the report financials section at full resolution">
-        <img src="assets/ipo-report-financials.png" alt="Financials section of an IPO report with restated figures, page references and ratio readings" loading="lazy"/>
-        <div class="appsheet-caption"><span>03 / Financials</span><strong>Restated figures and ratios</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-decision-sheet.png" target="_blank" aria-label="Open the decision brief at full resolution">
-        <img src="assets/ipo-decision-sheet.png" alt="Decision brief with hard-stop checks and the evidence for each" loading="lazy"/>
-        <div class="appsheet-caption"><span>04 / Decision brief</span><strong>Hard stops, with their evidence</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-anchors.png" target="_blank" aria-label="Open the anchor investor records at full resolution">
-        <img src="assets/ipo-anchors.png" alt="Anchor investor table showing each fund house's record against the Nifty 50" loading="lazy"/>
-        <div class="appsheet-caption"><span>05 / Anchors</span><strong>324 fund houses, measured against the Nifty</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-reader-extraction.png" target="_blank" aria-label="Open the prospectus reader output at full resolution">
-        <img src="assets/ipo-reader-extraction.png" alt="Prospectus reader output listing each value read, as printed, with its PDF page" loading="lazy"/>
-        <div class="appsheet-caption"><span>06 / Reader</span><strong>Every value with its PDF page</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-reader-accuracy.png" target="_blank" aria-label="Open the reader accuracy table at full resolution">
-        <img src="assets/ipo-reader-accuracy.png" alt="Accuracy table comparing the reader's values with answers read from the page images, with no wrong value" loading="lazy"/>
-        <div class="appsheet-caption"><span>07 / Accuracy</span><strong>Every value judged against the page</strong><small>Open ↗</small></div>
-      </a>
-    </div>
-    <div class="case-points">
-      <article class="case-point"><span>01</span><h3>Reads the whole filing</h3><p>Maps the table of contents to PDF pages, reads scanned pages through OCR, and keeps about 3,000 quoted values from a full offer document, each with its page.</p></article>
-      <article class="case-point"><span>02</span><h3>Proof before a figure is kept</h3><p>An AI reading stays only if code finds its quote on the page and the figures add up. Anything that fails is dropped, never repaired.</p></article>
-      <article class="case-point"><span>03</span><h3>Tested on history</h3><p>The rule checks were back-tested on 894 past IPOs without hindsight, and any rule change must show a before-and-after table first. The longer one-to-two-year view is still being proven, and the tool says so.</p></article>
-      <article class="case-point"><span>04</span><h3>Evidence, never a call</h3><p>The report and its chat answer only from the filing and the collected data. The tool presents evidence for a decision and does not make one.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- RICE-PADDY:START
-     Section reserved for the Rice Paddy Price Prediction project.
-     Keep the section id, the classes, and these START/END markers.
-     Replace the copy below with the real project details, and add
-     screenshots where the RICE-PADDY:SHOTS marker is. -->
-<section class="case-section case-rice" id="rice-paddy">
-  <div class="shell case-intro">
-    <div><p class="kicker">05 / Price forecasting</p><h2>Rice Paddy<br/><i>Price Prediction.</i></h2></div>
-    <div class="case-summary">
-      <p class="case-lede">We built a forecasting study for procurement teams that estimated Madhya Pradesh paddy prices one to three calendar months ahead.</p>
-      <p>Developed in my Digital Transformation Lead role with a project partner, the study audited market and purchase records separately and compared 19 forecasting methods in Python using monthly price history and a lagged-weather experiment. The AGMARKNET model chosen on earlier data had 10.25% three-month weighted absolute percentage error (WAPE), versus 10.02% for keeping the latest price; it did not establish a dependable improvement.</p>
-    </div>
-  </div>
-  <div class="shell">
-    <!-- RICE-PADDY:SHOTS -->
-    <div class="case-facts">
-      <div><b>174,556</b><span>public AGMARKNET price records audited</span></div>
-      <div><b>19</b><span>forecasting methods compared on the same test cases</span></div>
-      <div><b>1–3</b><span>calendar months ahead, evaluated as monthly targets</span></div>
-      <div><b>1,308</b><span>held-out AGMARKNET forecast cases across 11 origins</span></div>
-    </div>
-    <p class="shot-label">Real project outputs · public-market data</p>
-    <a class="shot shot-main" href="assets/rice-paddy-model-comparison.png" target="_blank" aria-label="Open the paddy-price model comparison at full resolution">
-      <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>Rice Paddy · historical model comparison</b></div>
-      <img src="assets/rice-paddy-model-comparison.png" alt="Three-month weighted absolute percentage errors for 19 paddy-price forecasting methods on the same held-out AGMARKNET cases" loading="lazy"/>
-      <div class="appsheet-caption"><span>01 / Comparison</span><strong>Nineteen methods on the same test cases</strong><small>Open ↗</small></div>
-    </a>
-    <div class="shot-grid">
-      <a class="shot" href="assets/rice-paddy-agmarknet-errors.png" target="_blank" aria-label="Open the AGMARKNET forecast-error chart at full resolution">
-        <img src="assets/rice-paddy-agmarknet-errors.png" alt="AGMARKNET forecast errors comparing three LightGBM variants with latest-price and seasonal baselines across one-, two- and three-month horizons" loading="lazy"/>
-        <div class="appsheet-caption"><span>02 / AGMARKNET</span><strong>Error across three monthly horizons</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/rice-paddy-emandi-errors.png" target="_blank" aria-label="Open the MP e-Mandi forecast-error chart at full resolution">
-        <img src="assets/rice-paddy-emandi-errors.png" alt="MP e-Mandi LightGBM and baseline forecast-error chart across three monthly horizons from a sparse historical test sample" loading="lazy"/>
-        <div class="appsheet-caption"><span>03 / MP e-Mandi</span><strong>Sparse MP e-Mandi backtest</strong><small>Open ↗</small></div>
-      </a>
-    </div>
-    <div class="case-points">
-      <article class="case-point"><span>01</span><h3>Kept data sources separate</h3><p>We checked dates, missing values, price-order errors and conflicting reports, set aside unresolved rows, and converted valid daily quotes into monthly observed-price medians. Unverified units stayed separate.</p></article>
-      <article class="case-point"><span>02</span><h3>Used history and context</h3><p>We built lagged and rolling price features, calendar seasonality and market/variety identifiers. Arrival histories were available only for MP e-Mandi; a separate LightGBM experiment used lagged NASA POWER weather.</p></article>
-      <article class="case-point"><span>03</span><h3>Validated against simple baselines</h3><p>We selected settings using earlier time periods and scored later rolling forecast origins against latest-price and seasonal baselines. WAPE described error, and the comparison distinguished validation-selected models from the lowest test error.</p></article>
-      <article class="case-point"><span>04</span><h3>Made results reviewable</h3><p>We displayed saved price history, forecast errors and comparison tables in a read-only local dashboard for procurement research. Historical backtests remained separate from live forecasts that had not been issued.</p></article>
-    </div>
-  </div>
-</section>
-<!-- RICE-PADDY:END -->
-
-<section class="case-section" id="homepal">
-  <div class="shell case-intro">
-    <div><p class="kicker">06 / iPhone app</p><h2>Homepal<br/><i>Household.</i></h2></div>
+    <div><p class="kicker">04 / iPhone app</p><h2>Homepal<br/><i>Household.</i></h2></div>
     <div class="case-summary">
       <p class="case-lede">One app for running a home: what is broken, what was spent, what to cook, and who is doing what.</p>
       <p>Homepal Household keeps a family's house issues room by room, household spending, a shared food sheet with recipes and a weekly menu, reminders, servicing and providers. Everyone in the home shares one copy across their phones. Ask AI answers questions, writes recipes and plans a menu, behind a one-time consent screen.</p>
@@ -401,7 +294,7 @@
 
 <section class="case-section" id="lifafa">
   <div class="shell case-intro">
-    <div><p class="kicker">07 / Live product</p><h2>Lifafa.<br/><i>The wedding envelope, for UPI.</i></h2></div>
+    <div><p class="kicker">05 / Live product</p><h2>Lifafa.<br/><i>The wedding envelope, for UPI.</i></h2></div>
     <div class="case-summary">
       <p class="case-lede">Wedding gift pages where guests pick one of the couple's dreams, write a blessing and pay by UPI, straight to the couple.</p>
       <p>Each couple gets a page in Hindi or English with their story, a few gift 'dreams' and a UPI link and QR code. Money goes directly to the couple's own UPI ID; Lifafa never holds it. A private dashboard lets the couple confirm each gift, keep the full shagun ledger including cash envelopes, and send thank-yous.</p>
@@ -443,6 +336,113 @@
     <a class="case-link" href="https://lifafa.madhur-0ce.workers.dev/w/aarav-and-meera" target="_blank" rel="noreferrer">See a live example page ↗</a>
   </div>
 </section>
+
+<section class="appsheet-section" id="appsheet">
+  <div class="shell appsheet-intro">
+    <div class="appsheet-copy">
+      <p class="kicker">06 / Business operations system</p>
+      <h2>An AppSheet system<br/><i>for everyday work.</i></h2>
+      <p class="appsheet-lede">In my Digital Transformation Lead role, I built an AppSheet application for assigning work, requesting approvals, recording readings, tracking history, and keeping staff and managers informed.</p>
+    </div>
+    <div class="appsheet-facts">
+      <div><b>80 pages</b><span>complete setup and handover guide</span></div>
+      <div><b>10 tables</b><span>connected business information</span></div>
+      <div><b>Controlled access</b><span>different views for staff and managers</span></div>
+      <div><b>Automated</b><span>scheduled work, reminders, and notifications</span></div>
+    </div>
+  </div>
+  <div class="shell appsheet-proof">
+    <div class="appsheet-proof-head">
+      <div><p class="kicker">Real project screenshots · private details removed</p><h3>Clear for managers.<br/><i>Simple for staff.</i></h3></div>
+      <p>The desktop view shows how work is organised. The mobile view shows what staff use while completing it.</p>
+    </div>
+    <div class="appsheet-device-grid">
+      <a class="appsheet-desktop" href="assets/appsheet-desktop-workflow.png" target="_blank" aria-label="Open the desktop AppSheet workflow configuration at full resolution">
+        <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>Desktop build view · role-filtered task workflow</b></div>
+        <img src="assets/appsheet-desktop-workflow.png" alt="Desktop AppSheet workflow configuration showing a role-filtered open tasks slice" loading="lazy"/>
+        <div class="appsheet-caption"><span>01 / Desktop</span><strong>Role-filtered task logic</strong><small>Open full resolution ↗</small></div>
+      </a>
+      <a class="appsheet-mobile" href="assets/appsheet-equipment-sanitized.png" target="_blank" aria-label="Open the mobile AppSheet field workflow at full resolution">
+        <div class="mobile-top" aria-hidden="true"><span>9:41</span><b>Field workflow</b><span>●●●</span></div>
+        <img src="assets/appsheet-equipment-sanitized.png" alt="Sanitized mobile AppSheet equipment selection workflow" loading="lazy"/>
+        <div class="appsheet-caption"><span>02 / Mobile</span><strong>Equipment selection</strong><small>Open full resolution ↗</small></div>
+      </a>
+    </div>
+    <a class="appsheet-data-map" href="assets/appsheet-schedules-sanitized.png" target="_blank" aria-label="Open the sanitized AppSheet schedule data map at full resolution">
+      <div class="appsheet-data-copy">
+        <p class="case-label">Work schedule</p>
+        <h3>Recurring tasks organised by location, owner, priority, and frequency.</h3>
+        <p>This view shows how daily checks, monthly readings, and annual services are planned behind the app.</p>
+        <span>Open full resolution ↗</span>
+      </div>
+      <img src="assets/appsheet-schedules-sanitized.png" alt="Sanitized schedule data backing the AppSheet operations workflow" loading="lazy"/>
+    </a>
+    <div class="appsheet-documentation" id="appsheet-manual">
+      <div class="manual-preview" aria-label="Selected pages from the implementation manual">
+        <a class="manual-page manual-page-primary" href="assets/manual-task-schema.png" target="_blank" aria-label="Open the task setup manual page at full resolution"><img src="assets/manual-task-schema.png" alt="Manual page explaining task information and rules" loading="lazy"/><span>Task setup · open page ↗</span></a>
+        <a class="manual-page manual-page-secondary" href="assets/manual-workflow-rules.png" target="_blank" aria-label="Open the workflow rules manual page at full resolution"><img src="assets/manual-workflow-rules.png" alt="Manual page documenting conditional workflow formulas and validation rules" loading="lazy"/><span>Workflow rules · open page ↗</span></a>
+      </div>
+      <div class="manual-content">
+        <p class="case-label">Setup and handover guide</p>
+        <h3>A complete guide to running the system.</h3>
+        <p class="manual-lede">The 80-page manual explains how to set up, test, use, and maintain the application.</p>
+        <div class="manual-chapters">
+          <article><span>01</span><div><h4>Information setup</h4><p>What information is stored, where it belongs, and which rules keep it accurate.</p></div></article>
+          <article><span>02</span><div><h4>Access levels</h4><p>What staff and managers can see and do inside the application.</p></div></article>
+          <article><span>03</span><div><h4>Daily workflows</h4><p>How tasks, approvals, requests, readings, and schedules move from start to finish.</p></div></article>
+          <article><span>04</span><div><h4>Automation &amp; support</h4><p>How reminders, notifications, testing, troubleshooting, and recovery are handled.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RICE-PADDY:START
+     Section reserved for the Rice Paddy Price Prediction project.
+     Keep the section id, the classes, and these START/END markers.
+     Replace the copy below with the real project details, and add
+     screenshots where the RICE-PADDY:SHOTS marker is. -->
+<section class="case-section case-rice" id="rice-paddy">
+  <div class="shell case-intro">
+    <div><p class="kicker">07 / Price forecasting</p><h2>Rice Paddy<br/><i>Price Prediction.</i></h2></div>
+    <div class="case-summary">
+      <p class="case-lede">We built a forecasting study for procurement teams that estimated Madhya Pradesh paddy prices one to three calendar months ahead.</p>
+      <p>Developed in my Digital Transformation Lead role with a project partner, the study audited market and purchase records separately and compared 19 forecasting methods in Python using monthly price history and a lagged-weather experiment. The AGMARKNET model chosen on earlier data had 10.25% three-month weighted absolute percentage error (WAPE), versus 10.02% for keeping the latest price; it did not establish a dependable improvement.</p>
+    </div>
+  </div>
+  <div class="shell">
+    <!-- RICE-PADDY:SHOTS -->
+    <div class="case-facts">
+      <div><b>174,556</b><span>public AGMARKNET price records audited</span></div>
+      <div><b>19</b><span>forecasting methods compared on the same test cases</span></div>
+      <div><b>1–3</b><span>calendar months ahead, evaluated as monthly targets</span></div>
+      <div><b>1,308</b><span>held-out AGMARKNET forecast cases across 11 origins</span></div>
+    </div>
+    <p class="shot-label">Real project outputs · public-market data</p>
+    <a class="shot shot-main" href="assets/rice-paddy-model-comparison.png" target="_blank" aria-label="Open the paddy-price model comparison at full resolution">
+      <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>Rice Paddy · historical model comparison</b></div>
+      <img src="assets/rice-paddy-model-comparison.png" alt="Three-month weighted absolute percentage errors for 19 paddy-price forecasting methods on the same held-out AGMARKNET cases" loading="lazy"/>
+      <div class="appsheet-caption"><span>01 / Comparison</span><strong>Nineteen methods on the same test cases</strong><small>Open ↗</small></div>
+    </a>
+    <div class="shot-grid">
+      <a class="shot" href="assets/rice-paddy-agmarknet-errors.png" target="_blank" aria-label="Open the AGMARKNET forecast-error chart at full resolution">
+        <img src="assets/rice-paddy-agmarknet-errors.png" alt="AGMARKNET forecast errors comparing three LightGBM variants with latest-price and seasonal baselines across one-, two- and three-month horizons" loading="lazy"/>
+        <div class="appsheet-caption"><span>02 / AGMARKNET</span><strong>Error across three monthly horizons</strong><small>Open ↗</small></div>
+      </a>
+      <a class="shot" href="assets/rice-paddy-emandi-errors.png" target="_blank" aria-label="Open the MP e-Mandi forecast-error chart at full resolution">
+        <img src="assets/rice-paddy-emandi-errors.png" alt="MP e-Mandi LightGBM and baseline forecast-error chart across three monthly horizons from a sparse historical test sample" loading="lazy"/>
+        <div class="appsheet-caption"><span>03 / MP e-Mandi</span><strong>Sparse MP e-Mandi backtest</strong><small>Open ↗</small></div>
+      </a>
+    </div>
+    <div class="case-points">
+      <article class="case-point"><span>01</span><h3>Kept data sources separate</h3><p>We checked dates, missing values, price-order errors and conflicting reports, set aside unresolved rows, and converted valid daily quotes into monthly observed-price medians. Unverified units stayed separate.</p></article>
+      <article class="case-point"><span>02</span><h3>Used history and context</h3><p>We built lagged and rolling price features, calendar seasonality and market/variety identifiers. Arrival histories were available only for MP e-Mandi; a separate LightGBM experiment used lagged NASA POWER weather.</p></article>
+      <article class="case-point"><span>03</span><h3>Validated against simple baselines</h3><p>We selected settings using earlier time periods and scored later rolling forecast origins against latest-price and seasonal baselines. WAPE described error, and the comparison distinguished validation-selected models from the lowest test error.</p></article>
+      <article class="case-point"><span>04</span><h3>Made results reviewable</h3><p>We displayed saved price history, forecast errors and comparison tables in a read-only local dashboard for procurement research. Historical backtests remained separate from live forecasts that had not been issued.</p></article>
+    </div>
+  </div>
+</section>
+<!-- RICE-PADDY:END -->
 
 <section class="case-section case-watchbot" id="watchbot">
   <div class="shell case-intro">
