@@ -154,51 +154,67 @@
 </section>
 
 <section class="case-section case-ipo" id="ipo">
-  <div class="shell case-intro">
-    <div><p class="kicker">02 / Investment research tool</p><h2>IPO<br/><i>Dossier.</i></h2></div>
-    <div class="case-summary">
-      <p class="case-lede">A research tool for Indian IPOs that reads the whole offer document and tests every figure against the page it came from.</p>
-      <p>A Python reader maps each filing and extracts the offer terms and financial statements. AI fills a gap only when its exact quote is found on the named page and the document's own arithmetic agrees. The dashboard tracks open, upcoming and listed issues, builds a report and a short decision brief, and overlays the live subscription book, grey-market premium and anchor investors; a nightly pass rebuilt each verdict from 47 rule-based checks, tested on a history of nearly 900 past IPOs.</p>
-      <div class="case-note"><span></span>Current-role project · co-developed with a project partner · I built the prospectus reader, the history table, and the scoring and back-tests · public market data shown · private notes removed</div>
-    </div>
-  </div>
-  <div class="shell">
-    <div class="case-facts">
-      <div><b>0</b><span>wrong values across 33 test documents: 549 correct and 111 withheld</span></div>
-      <div><b>894</b><span>past IPOs back-tested, each judged only on what was known when it opened</span></div>
-      <div><b>1,213</b><span>past issues in the history table behind the back-tests</span></div>
-      <div><b>47</b><span>checks per issue, every unknown named and never counted as zero</span></div>
-    </div>
-    <p class="shot-label">Real product · public market data</p>
-    <a class="shot shot-main" href="assets/ipo-dashboard.png" target="_blank" aria-label="Open the IPO Dossier dashboard at full resolution">
-      <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>IPO Dossier · dashboard</b></div>
-      <img src="assets/ipo-dashboard.png" alt="IPO Dossier dashboard with a question box, an issue report, upcoming IPO cards and recent listing performance" loading="lazy"/>
-      <div class="appsheet-caption"><span>01 / Dashboard</span><strong>Open issues, reports and listing results in one view</strong><small>Open full resolution ↗</small></div>
-    </a>
-    <div class="shot-grid">
-      <a class="shot" href="assets/ipo-report-top.png" target="_blank" aria-label="Open the report story section at full resolution">
-        <img src="assets/ipo-report-top.png" alt="Top of an IPO report with issue terms and the company story, each point cited to a prospectus page" loading="lazy"/>
-        <div class="appsheet-caption"><span>02 / Report</span><strong>The story, cited to the page</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-report-financials.png" target="_blank" aria-label="Open the report financials section at full resolution">
-        <img src="assets/ipo-report-financials.png" alt="Financials section of an IPO report with restated figures, page references and ratio readings" loading="lazy"/>
-        <div class="appsheet-caption"><span>03 / Financials</span><strong>Restated figures and ratios</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-decision-sheet.png" target="_blank" aria-label="Open the decision brief at full resolution">
-        <img src="assets/ipo-decision-sheet.png" alt="Decision brief with hard-stop checks and the evidence for each" loading="lazy"/>
-        <div class="appsheet-caption"><span>04 / Decision brief</span><strong>Hard stops, with their evidence</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-anchors.png" target="_blank" aria-label="Open the anchor investor records at full resolution">
-        <img src="assets/ipo-anchors.png" alt="Anchor investor table showing each fund house's record against the Nifty 50" loading="lazy"/>
-        <div class="appsheet-caption"><span>05 / Anchors</span><strong>324 fund houses, measured against the Nifty</strong><small>Open ↗</small></div>
-      </a>
-      <a class="shot" href="assets/ipo-reader-extraction.png" target="_blank" aria-label="Open the prospectus reader output at full resolution">
+<div class="shell case-intro">
+<div><p class="kicker">02 / Investment research platform</p><h2>IPO<br/><i>Dossier.</i></h2></div>
+<div class="case-summary">
+<p class="case-lede">A research platform for Indian IPOs: it reads each offer document, scores the company under a written rule book, and shows the evidence behind every point.</p>
+<p>For every mainboard and SME issue the site keeps the live picture: price band, subscription book, grey-market premium and calendar. It then builds a verdict in three parts, a company score out of 100, a two-year holding score and a listing-gain score. Each score opens to the exact checks and figures that earned or lost its points, names what remains unchecked, and holds risk checks such as audit findings and profit against cash flow for a person's review. Beside the verdict the site shows how past ratings fared, writes a report for each issue, and tracks every anchor fund house's record against the Nifty.</p>
+<div class="case-note"><span></span>Current-role project · built with one project partner; we worked on all of it together · public market data shown · company names blurred wherever a rating appears</div>
+</div>
+</div>
+<div class="shell">
+<div class="case-facts">
+<div><b>3</b><span>scores for every issue: company, two-year holding and listing gain, under rule book v3.0</span></div>
+<div><b>425</b><span>mainboard IPOs since January 2021 behind the returns-by-rating table</span></div>
+<div><b>396</b><span>fund houses' anchor records tracked across 391 listed IPOs</span></div>
+<div><b>0</b><span>wrong values across 33 test documents: 549 correct and 111 withheld</span></div>
+</div>
+<p class="shot-label">Live product · captured 24 December 2026 · names blurred beside ratings</p>
+<a class="shot shot-main" href="assets/ipo-live-dashboard.webp" target="_blank" aria-label="Open the IPO Dossier dashboard at full resolution">
+<div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><b>IPO Dossier · dashboard</b></div>
+<img src="assets/ipo-live-dashboard.webp" alt="Dashboard with counts of open and upcoming issues, the open IPO table with bids, the Nifty 50 chart, the IPO calendar and grey-market trends" loading="lazy"/>
+<div class="appsheet-caption"><span>01 / Dashboard</span><strong>Open issues, the market and the calendar in one view</strong><small>Open full resolution ↗</small></div>
+</a>
+<div class="shot-grid">
+<a class="shot" href="assets/ipo-live-verdict.webp" target="_blank" aria-label="Open three scores for every issue, under one rule book at full resolution">
+<img src="assets/ipo-live-verdict.webp" alt="Verdict page with three score dials for company, two-year holding and listing gain, a one-line assessment, what remains unchecked and the issue terms" loading="lazy"/>
+<div class="appsheet-caption"><span>02 / Verdict</span><strong>Three scores for every issue, under one rule book</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-score.webp" target="_blank" aria-label="Open each point traced to the figures that earned it at full resolution">
+<img src="assets/ipo-live-score.webp" alt="Company score breakdown: 28 out of 100, with points for operating cash and cash per rupee of profit shown beside the yearly figures" loading="lazy"/>
+<div class="appsheet-caption"><span>03 / Score</span><strong>Each point traced to the figures that earned it</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-financials.webp" target="_blank" aria-label="Open financials and ratios from the offer document at full resolution">
+<img src="assets/ipo-live-financials.webp" alt="Three-year chart of revenue, net profit and operating cash beside return ratios and shareholding after the issue" loading="lazy"/>
+<div class="appsheet-caption"><span>04 / Financials</span><strong>Financials and ratios from the offer document</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-scenarios.webp" target="_blank" aria-label="Open what the price needs, and how the score adds up at full resolution">
+<img src="assets/ipo-live-scenarios.webp" alt="Four profit scenarios set against the profit the price needs, beside how the holding score adds up from company and market points" loading="lazy"/>
+<div class="appsheet-caption"><span>05 / Holding</span><strong>What the price needs, and how the score adds up</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-returns.webp" target="_blank" aria-label="Open how past ratings fared, shown beside the verdict at full resolution">
+<img src="assets/ipo-live-returns.webp" alt="Table of median returns after two years for past issues rated strong, medium and weak" loading="lazy"/>
+<div class="appsheet-caption"><span>06 / History</span><strong>How past ratings fared, shown beside the verdict</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-report.webp" target="_blank" aria-label="Open a 14-page written report for each issue at full resolution">
+<img src="assets/ipo-live-report.webp" alt="First page of a written report with the issue terms, grey-market premium changes and subscription by investor class" loading="lazy"/>
+<div class="appsheet-caption"><span>07 / Report</span><strong>A 14-page written report for each issue</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-reports.webp" target="_blank" aria-label="Open every report, with its view and score at full resolution">
+<img src="assets/ipo-live-reports.webp" alt="List of reports with board, stage, date, view and company score" loading="lazy"/>
+<div class="appsheet-caption"><span>08 / Reports</span><strong>Every report, with its view and score</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-live-anchors.webp" target="_blank" aria-label="Open 396 fund houses, measured against the nifty at full resolution">
+<img src="assets/ipo-live-anchors.webp" alt="Anchor investor table showing each fund house's issues and how often they beat the Nifty" loading="lazy"/>
+<div class="appsheet-caption"><span>09 / Anchors</span><strong>396 fund houses, measured against the Nifty</strong><small>Open ↗</small></div>
+</a>
+<a class="shot" href="assets/ipo-reader-extraction.png" target="_blank" aria-label="Open the prospectus reader output at full resolution">
         <img src="assets/ipo-reader-extraction.png" alt="Prospectus reader output listing each value read, as printed, with its PDF page" loading="lazy"/>
-        <div class="appsheet-caption"><span>06 / Reader</span><strong>Every value with its PDF page</strong><small>Open ↗</small></div>
+        <div class="appsheet-caption"><span>10 / Reader</span><strong>Every value with its PDF page</strong><small>Open ↗</small></div>
       </a>
       <a class="shot" href="assets/ipo-reader-accuracy.png" target="_blank" aria-label="Open the reader accuracy table at full resolution">
         <img src="assets/ipo-reader-accuracy.png" alt="Accuracy table comparing the reader's values with answers read from the page images, with no wrong value" loading="lazy"/>
-        <div class="appsheet-caption"><span>07 / Accuracy</span><strong>Every value judged against the page</strong><small>Open ↗</small></div>
+        <div class="appsheet-caption"><span>11 / Accuracy</span><strong>Every value judged against the page</strong><small>Open ↗</small></div>
 </a>
 </div>
 <div class="deep" id="ipo-proof">
@@ -207,15 +223,15 @@
 <div class="shot-grid">
 <a class="shot" href="assets/ipo-proof-01.webp" target="_blank" aria-label="Open five states for every cell the reader wanted at full resolution">
 <img src="assets/ipo-proof-01.webp" alt="Proof pack page with a tally of 600 proved figures, 15 proved absent, 5 proved unreadable, 332 not settled and 100 not wanted, above a table of cells with state, code, page and proof" loading="lazy"/>
-<div class="appsheet-caption"><span>08 / Proof pack</span><strong>Five states for every cell the reader wanted</strong><small>Open ↗</small></div>
+<div class="appsheet-caption"><span>12 / Proof pack</span><strong>Five states for every cell the reader wanted</strong><small>Open ↗</small></div>
 </a>
 <a class="shot" href="assets/ipo-proof-02.webp" target="_blank" aria-label="Open a figure is kept when the page's own sums agree at full resolution">
 <img src="assets/ipo-proof-02.webp" alt="Balance sheet lines proved by identity, each row showing the printed value, the page and the arithmetic that confirms it" loading="lazy"/>
-<div class="appsheet-caption"><span>09 / Proved by arithmetic</span><strong>A figure is kept when the page's own sums agree</strong><small>Open ↗</small></div>
+<div class="appsheet-caption"><span>13 / Proved by arithmetic</span><strong>A figure is kept when the page's own sums agree</strong><small>Open ↗</small></div>
 </a>
 <a class="shot" href="assets/ipo-proof-03.webp" target="_blank" aria-label="Open one failed check, and the figure is refused at full resolution">
 <img src="assets/ipo-proof-03.webp" alt="A profit figure marked proved unreadable because one cross-check against the statement of adjustments failed" loading="lazy"/>
-<div class="appsheet-caption"><span>10 / Withheld</span><strong>One failed check, and the figure is refused</strong><small>Open ↗</small></div>
+<div class="appsheet-caption"><span>14 / Withheld</span><strong>One failed check, and the figure is refused</strong><small>Open ↗</small></div>
 </a>
 </div>
 <div class="case-facts deep-facts">
@@ -229,7 +245,7 @@
       <article class="case-point"><span>01</span><h3>Reads the whole filing</h3><p>Maps the table of contents to PDF pages, reads scanned pages through OCR, and keeps about 3,000 quoted values from a full offer document, each with its page.</p></article>
       <article class="case-point"><span>02</span><h3>Proof before a figure is kept</h3><p>An AI reading stays only if code finds its quote on the page and the figures add up. Anything that fails is dropped, never repaired.</p></article>
       <article class="case-point"><span>03</span><h3>Tested on history</h3><p>The rule checks were back-tested on 894 past IPOs without hindsight, and any rule change must show a before-and-after table first. The longer one-to-two-year view is still being proven, and the tool says so.</p></article>
-      <article class="case-point"><span>04</span><h3>Evidence, never a call</h3><p>The report and its chat answer only from the filing and the collected data. The tool presents evidence for a decision and does not make one.</p></article>
+      <article class="case-point"><span>04</span><h3>A rating with its reasons</h3><p>Each rating is a rule-book score, not a prediction, and the page says so. It lists what remains unchecked and stays provisional until a person has reviewed the flagged risk checks. The report and its chat answer only from the filing and the collected data.</p></article>
       <article class="case-point"><span>05</span><h3>Finds its own documents</h3><p>A finder looks on the issuer's and lead managers' own sites for the final offer document. In an unaided trial it found 7 of 11, up from none, and a newer document is re-read automatically while the older report is kept if the new one is poorer.</p></article>
       <article class="case-point"><span>06</span><h3>Says why a verdict moved</h3><p>Each verdict was rebuilt nightly and saved only when something changed, with a log naming the check that moved it. Every unknown carries a reason, such as "not in the document", and a forward scorecard sets each pre-listing verdict against later prices.</p></article>
 <article class="case-point"><span>07</span><h3>Missing is never zero</h3><p>A figure the document does not print is recorded as absent, with one of eight named reasons, and can never count as a pass. Pushing on those gaps took average evidence coverage per issue from 36 to 83 and cut "figure missing" points from 615 to 200.</p></article>
@@ -636,6 +652,12 @@
 <div class="extra-grid extra-grid-2">
 <a href="assets/planner-boards.webp" target="_blank"><img src="assets/planner-boards.webp" alt="Planner page listing job boards in groups, each with a short note and a Save button" loading="lazy"/><span>Where to look</span></a>
 <a href="assets/planner-employers.webp" target="_blank"><img src="assets/planner-employers.webp" alt="Employer cards grouped into global remote-first companies and Indian startups, some marked best fit" loading="lazy"/><span>Employers, with the evidence found</span></a>
+</div>
+</article>
+<article class="extra-item">
+<div class="extra-text"><h3>Job search tracker</h3><p>A sheet that ranks every lead by whether it is worth the time: the chance of landing it, whether the listing is real, what it realistically pays, and where the application stands. Separate tabs hold full-time roles, closed leads and a note on how to read it.</p><ul class="extra-nums"><li><b>4</b> tabs</li><li><b>6</b> checks on every lead, from chance to realistic pay</li></ul></div>
+<div class="extra-grid extra-grid-1">
+<a href="assets/planner-jobtracker.webp" target="_blank"><img src="assets/planner-jobtracker.webp" alt="Sheet with rank, platform, role, chance, a real-and-good rating and realistic pay for each lead" loading="lazy"/><span>Every lead rated before any time is spent</span></a>
 </div>
 </article>
 <article class="extra-item">
