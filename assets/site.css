@@ -73,7 +73,7 @@
 .tour-cap small { font-size: 12px; line-height: 1.45; color: #5d5a52; }
 .tour-card:hover img, .tour-card:focus-visible img { filter: brightness(.96); }
 .tour-hint { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--muted); margin: 8px 0 0; }
-#tour-tasks:checked ~ .tour-panels .tour-panel-tasks,
+#tour-new:checked ~ .tour-panels .tour-panel-new, #tour-tasks:checked ~ .tour-panels .tour-panel-tasks,
 #tour-schedules:checked ~ .tour-panels .tour-panel-schedules,
 #tour-approvals:checked ~ .tour-panels .tour-panel-approvals,
 #tour-rent:checked ~ .tour-panels .tour-panel-rent,
@@ -82,7 +82,7 @@
 #tour-legal:checked ~ .tour-panels .tour-panel-legal,
 #tour-models:checked ~ .tour-panels .tour-panel-models,
 #tour-admin:checked ~ .tour-panels .tour-panel-admin { display: block; }
-#tour-tasks:checked ~ .tour-tabs [for="tour-tasks"],
+#tour-new:checked ~ .tour-tabs [for="tour-new"], #tour-tasks:checked ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:checked ~ .tour-tabs [for="tour-schedules"],
 #tour-approvals:checked ~ .tour-tabs [for="tour-approvals"],
 #tour-rent:checked ~ .tour-tabs [for="tour-rent"],
@@ -91,7 +91,7 @@
 #tour-legal:checked ~ .tour-tabs [for="tour-legal"],
 #tour-models:checked ~ .tour-tabs [for="tour-models"],
 #tour-admin:checked ~ .tour-tabs [for="tour-admin"] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
-#tour-tasks:focus-visible ~ .tour-tabs [for="tour-tasks"],
+#tour-new:focus-visible ~ .tour-tabs [for="tour-new"], #tour-tasks:focus-visible ~ .tour-tabs [for="tour-tasks"],
 #tour-schedules:focus-visible ~ .tour-tabs [for="tour-schedules"],
 #tour-approvals:focus-visible ~ .tour-tabs [for="tour-approvals"],
 #tour-rent:focus-visible ~ .tour-tabs [for="tour-rent"],
